@@ -59,7 +59,7 @@ PROCEDURE
  Type your code in New Editor 
  Save the file
 # CODE
-`
+```
 clc;
 clear;
 close;
@@ -85,7 +85,7 @@ eam=(Ec+am).* cos(2*%pi*Fc*t);
 subplot(3,1,3);
 plot(t,eam);
 title("AM Wave");
-`
+```
 # TABULATION
 
 # CALCULATION
