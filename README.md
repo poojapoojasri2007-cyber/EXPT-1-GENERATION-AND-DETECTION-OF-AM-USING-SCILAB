@@ -57,7 +57,35 @@ PROCEDURE
  Refer Algorithms and write code for the experiment. 
  Open SCILAB in System 
  Type your code in New Editor 
- Save the file 
+ Save the file
+# CODE
+``
+clc;
+clear;
+close;
+
+Em=200
+Fm=5
+Ec=2000
+Fc=10
+Fs=20000
+t=0:1/Fs:3/Fm;
+
+am=Em*sin(2*%pi*Fm*t);
+subplot(3,1,1);
+plot(t,am);
+title("Message Signal");
+
+c=Ec*sin(2*%pi*Fc*t);
+subplot(3,1,2);
+plot(t,c);
+title("Carrier Signal");
+
+eam=(Ec+am).* cos(2*%pi*Fc*t);
+subplot(3,1,3);
+plot(t,eam);
+title("AM Wave");
+``
 # TABULATION
 
 # CALCULATION
