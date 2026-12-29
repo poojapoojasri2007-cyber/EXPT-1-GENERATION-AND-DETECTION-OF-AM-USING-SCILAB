@@ -86,16 +86,22 @@ subplot(3,1,3);
 plot(t,eam);
 title("AM Wave");
 ```
+
+![Experiment 1 — code, page 3](images/ex1-page-03.jpg)
+
 # TABULATION
-<img width="1005" height="1599" alt="image" src="https://github.com/user-attachments/assets/92a47dc1-8e7a-4682-9461-0cfd0bffd22f" />
+
+![Experiment 1 — tabulation, page 1](images/ex1-page-01.jpg)
 
 # CALCULATION
-<img width="1014" height="1600" alt="image" src="https://github.com/user-attachments/assets/ced81840-e05f-4e74-8df4-083daffe5327" />
-<img width="1152" height="1308" alt="image" src="https://github.com/user-attachments/assets/45cec44b-302f-4dad-9823-2537e53e40a1" />
 
+![Experiment 1 — calculation, page 2](images/ex1-page-02.jpg)
 
-# MODEL GRAPH 
-<img width="1584" height="1600" alt="image" src="https://github.com/user-attachments/assets/519f6ee8-59ed-4eaa-86e0-dbe107a071cd" />
+![Experiment 1 — calculation, page 4](images/ex1-page-04.jpg)
+
+# MODEL GRAPH
+
+![Experiment 1 — model graph, page 5](images/ex1-page-05.jpg)
 
 # RESULT
 Thus, the Amplitude modulated (AM) using was successfully generated using Scilab.
